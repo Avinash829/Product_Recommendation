@@ -1,0 +1,25 @@
+{
+    "name": "demo",
+    "version": "1.0.0",
+    "description": "",
+    "license": "ISC",
+    "author": "",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "dependencies": {
+        "@langchain/community": "^0.3.53",
+        "@langchain/core": "^0.3.73",
+        "@langchain/google-genai": "^0.2.16",
+        "@langchain/langgraph": "^0.4.9",
+        "@langchain/tavily": "^0.1.5",
+        "dotenv": "^16.4.5",
+        "langchain": "^0.3.32",
+        "langsmith": "^0.3.67",
+        "pdf-parse": "^1.1.1",
+        "youtube-transcript": "^1.2.1",
+        "zod": "^3.25.76"
+    }
+}
